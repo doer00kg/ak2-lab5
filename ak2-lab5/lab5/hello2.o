@@ -1,0 +1,17 @@
+ELF          (            P	     4     (      p@-È @ „ @@„   „  @„ îÂ˛ˇˇÎ îÂ
+ Q„  ö   „  @„˛ˇˇÎ ‡„pÄΩË0A‚P†·  Q„ S  ä   „  @„˛ˇˇÎ @†„ 0ïÂ S·@Ñ‚  ö˛ˇˇÎ  P„¯ˇˇ
+pÄΩË  †„pÄΩË    ∞∞™Ä   „  @„˛ˇˇÍ    ∞∞∞Äcount description=Hello2: –í–∏–∫–ª–∏–∫–∞—î print_hello –∑ hello1 author=denis license=Dual BSD/GPL parm=count:–ö—ñ–ª—å–∫—ñ—Å—Ç—å –≤–∏–∫–ª–∏–∫—ñ–≤ print_hello (1-10, 0=warning) parmtype=count:uint    6–ó–∞–≤–∞–Ω—Ç–∞–∂–µ–Ω–Ω—è –º–æ–¥—É–ª—è hello2 –∑ count=%u
+ 3–ü–æ–º–∏–ª–∫–∞: count > 10 (%u). –ú–æ–¥—É–ª—å –ù–ï –∑–∞–≤–∞–Ω—Ç–∞–∂–µ–Ω–æ!
+   4–ü–æ–ø–µ—Ä–µ–¥–∂–µ–Ω–Ω—è: count=%u (–Ω–µ–±–∞–∂–∞–Ω–µ –∑–Ω–∞—á–µ–Ω–Ω—è). –ü—Ä–æ–¥–æ–≤–∂—É—î–º–æ.
+  6–í–∏–≤–∞–Ω—Ç–∞–∂–µ–Ω–Ω—è –º–æ–¥—É–ª—è hello2...
+              §ˇ      GCC: (GNU Toolchain for the A-profile Architecture 8.3-2019.03 (arm-rel-8.36)) 8.3.0 A.   aeabi $   7-A 
+ A	"                               Òˇ                                                        
+              
+       à                   #              (   <          -   å                                       2                            	 
+             	 5           	 A                          
+               2                            2              F            2              —                          X       ;     r   ;        á   I        ù   ^   M     ±   ´                      2                            2              …                                                      ◊              ﬁ              Í                    à     
+          	              *              hello2.c $a hello2_init .LANCHOR0 .LC0 .LC1 .LC2 $d hello2_exit .LC3 __param_str_count __UNIQUE_ID_description25 __UNIQUE_ID_author24 __UNIQUE_ID_license23 __UNIQUE_ID_count22 __UNIQUE_ID_counttype21 __param_count printk print_hello __aeabi_unwind_cpp_pr0 init_module cleanup_module __this_module param_ops_uint       +     ,     +	     ,	     )  (   +
+  ,   ,
+  0   )  P   +
+  T   ,
+  X   )  p   *      *       +      +     ,     )      *       +           .     /        .symtab .strtab .shstrtab .data .bss .rel.init.text .ARM.extab.init.text .rel.ARM.exidx.init.text .rel.exit.text .ARM.extab.exit.text .rel.ARM.exidx.exit.text .rodata .modinfo .rodata.str1.4 .rel__param .comment .note.GNU-stack .ARM.attributes                                            D             4                                   4                     !             8                      ?             8   à                  &   	   @       †   `               5             ¿                      N     pÇ       ¿                    J   	   @                          |             »                     c   	   @               	         r             ‘                      ã     pÇ       ‘      	              á   	   @       (                 †             ‹                     ®             ‚   ø                  ±      2       §  #                ƒ             »                    ¿   	   @       8                  Ã      0       ‹  V                 ’              2                     Â     p        2  /                                d        )         	              d  9                               X  ı                  
